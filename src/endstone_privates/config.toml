@@ -1,0 +1,39 @@
+# Endstone Privates — налаштування
+
+[platform]
+# Розмір платформи: X — ширина, Z — довжина (орієнтація фіксована)
+size_x = 20
+size_z = 30
+# Блок підлоги; ванд попередить, якщо виділення складається з інших блоків
+floor_block = "minecraft:gray_concrete"
+
+[wand]
+item = "minecraft:blaze_rod"
+name = "§6Приват-ванд"
+
+[hologram]
+enabled = true
+# Показувати голограму з ім'ям власника над зайнятими платформами
+show_owner = true
+free_text = "§aВільна платформа"
+owned_text = "§eПлатформа гравця §f{owner}"
+offset_y = 1.0
+sync_interval_ticks = 100
+
+[world]
+# Чи можна поза платформами користуватися дверима, кнопками, важелями
+allow_interact = true
+# Захищати світ поза платформами від вибухів
+protect_explosions = true
+
+[teleport]
+# Дозволити гравцям телепортуватися до вільних платформ через меню
+allow_tp_to_free = true
+
+[database]
+file = "privates.db"
+
+# Будь-яке повідомлення можна перевизначити тут за його ключем, наприклад:
+# claim_success = "§aПлатформа #{id} тепер ваша!"
+[messages]
+prefix = "§8[§bПривати§8]§r "
