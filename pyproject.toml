@@ -7,6 +7,9 @@ name = "endstone-privates"
 version = "1.0.0"
 description = "Приватні платформи 20x30 з прапорами, друзями та захистом світу"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Maxim6321ua (Timoxa Craft Studio)" }]
 dependencies = ["endstone>=0.11.0"]
 
 [project.entry-points.endstone]
